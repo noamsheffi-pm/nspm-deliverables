@@ -202,5 +202,10 @@
     "tag": "flow",
     "title": "Yoshi Cheatsheet — Slack Follow-up Agent",
     "meta": "Agent docs · May 2026"
+  },
+  "reinvent-virtual-datasets-demo-guide/": {
+    "tag": "demo",
+    "title": "Virtual datasets demo guide",
+    "meta": "re:Invent 2026 · SE guide"
   }
 }
