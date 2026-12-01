@@ -207,5 +207,10 @@
     "tag": "demo",
     "title": "Virtual datasets demo guide",
     "meta": "re:Invent 2026 · SE guide"
+  },
+  "tm-shape-your-pipeline/": {
+    "tag": "pitch",
+    "title": "Traffic Management: shape the pipeline to your business",
+    "meta": "Traffic Management pitch · December 2026"
   }
 }
