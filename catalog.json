@@ -103,6 +103,11 @@
     "title": "Quota Flow Map",
     "meta": "Reservations vs limits · concept · Jul 2026"
   },
+  "reinvent-virtual-datasets-demo-guide/": {
+    "tag": "demo",
+    "title": "Virtual datasets demo guide",
+    "meta": "re:Invent 2026 · SE guide"
+  },
   "reserved-column-schema-explorer-options.html": {
     "title": "Schema Explorer Reserved Column: options A and B",
     "tag": "design",
@@ -112,6 +117,11 @@
     "tag": "review",
     "title": "Sprint Demo 01-09-2026",
     "meta": "Pipeline · Governance · Monetization · Sep 2026"
+  },
+  "sprint-demo-01-12-2026-v16.html": {
+    "title": "Sprint Demo 01-12-2026",
+    "tag": "demo",
+    "meta": "Sprint demo · Dec 2026"
   },
   "sprint-demo-01-12-2026-v6.html": {
     "title": "Sprint Demo 01-12-2026",
@@ -173,6 +183,11 @@
     "title": "Dataspaces and datasets: the three layers",
     "meta": "IBM Cloud Logs concept · Sep 2026"
   },
+  "tm-shape-your-pipeline/": {
+    "tag": "pitch",
+    "title": "Traffic Management: shape the pipeline to your business",
+    "meta": "Traffic Management pitch · December 2026"
+  },
   "v1-to-v2-gap-page.html": {
     "tag": "review",
     "title": "Usage Metric V2: one meter",
@@ -202,15 +217,5 @@
     "tag": "flow",
     "title": "Yoshi Cheatsheet — Slack Follow-up Agent",
     "meta": "Agent docs · May 2026"
-  },
-  "reinvent-virtual-datasets-demo-guide/": {
-    "tag": "demo",
-    "title": "Virtual datasets demo guide",
-    "meta": "re:Invent 2026 · SE guide"
-  },
-  "tm-shape-your-pipeline/": {
-    "tag": "pitch",
-    "title": "Traffic Management: shape the pipeline to your business",
-    "meta": "Traffic Management pitch · December 2026"
   }
 }
