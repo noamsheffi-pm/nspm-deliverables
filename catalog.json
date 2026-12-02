@@ -113,6 +113,11 @@
     "tag": "design",
     "meta": "Schema Manager · Nov 2026"
   },
+  "set-labels-pitch/": {
+    "tag": "pitch",
+    "title": "Set Labels: data usage by business unit",
+    "meta": "Set Labels pitch · December 2026"
+  },
   "sprint-demo-01-09-2026.html": {
     "tag": "review",
     "title": "Sprint Demo 01-09-2026",
