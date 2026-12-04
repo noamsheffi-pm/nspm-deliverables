@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TCO policy impact check</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="Internal: see what a TCO policy save will block, before you save. Design preview for Radiant and Nimbus.">
+<meta name="description" content="Internal: see what a TCO policy save moves, before you save. Design preview for Radiant and Nimbus.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/replays/replay.css">
@@ -87,16 +87,16 @@ code{font-family:var(--mono);font-size:.9em;color:var(--mint)}
 <section class="hero">
   <div class="chips"><span class="chip on">Coming soon</span><span class="chip on">Design preview</span><span class="chip">No release date</span><span class="chip">Not decided: TCO or Traffic Management</span></div>
   <span class="kicker">TCO Optimizer · Log policies</span>
-  <h1>See what a policy save will block, <span class="g">before you save</span></h1>
+  <h1>See what a policy save moves, <span class="g">before you save</span></h1>
   <p class="lead">An impact check in the TCO policy drawer. It lists every application and subsystem whose priority changes, for new and edited policies.</p>
 </section>
 
 <section>
-  <div class="head"><span class="kicker">The problem today</span><h2>One edit can block logs that nobody touched</h2></div>
+  <div class="head"><span class="kicker">The problem today</span><h2>One edit can move logs that nobody touched</h2></div>
   <div class="cards">
     <div class="card"><h3>The preview ignores order</h3><p>The edit preview shows only the edited policy's own data. A narrower policy looks smaller and safer.</p></div>
-    <div class="card"><h3>The catch-all decides in silence</h3><p>Data that no policy matches any more falls into the Block catch-all at once. Blocked data is not stored.</p></div>
-    <div class="card"><h3>Found hours later</h3><p>At one payments customer on 1 Dec, a clean-up edit sent logs to Block. More than 11 hours of logs were lost and cannot be recovered.</p></div>
+    <div class="card"><h3>The default policy decides in silence</h3><p>Data that no policy matches any more falls to the default TCO policy at once. If that policy is Block, the data is not stored.</p></div>
+    <div class="card"><h3>Found hours later</h3><p>At one payments customer on 1 Dec, a clean-up edit dropped logs to the default policy, which for them was Block. More than 11 hours of logs were lost and cannot be recovered.</p></div>
   </div>
   <p class="fine">An alert after the save comes after the loss. The check has to come before Save.</p>
 </section>
@@ -115,7 +115,7 @@ code{font-family:var(--mono);font-size:.9em;color:var(--mint)}
 <section>
   <div class="head"><span class="kicker">Not in this design</span><h2>What the check does not cover</h2></div>
   <div class="trade">
-    <div><b>A rename at the shipper</b><span>No save happens, so this check cannot see it. That needs a second part: a warning when new data lands in a Block catch-all. No design yet.</span></div>
+    <div><b>A rename at the shipper</b><span>No save happens, so this check cannot see it. That needs a second part: a warning when new data falls to the default policy. No design yet.</span></div>
     <div><b>Terraform and API saves</b><span>There is no screen. The safe behaviour is not decided.</span></div>
     <div><b>Where it is built</b><span>TCO is removed at the end of June 2027. Build it in TCO, or only in the Traffic Management preview: not decided.</span></div>
   </div>
